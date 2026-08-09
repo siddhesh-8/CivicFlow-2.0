@@ -1,0 +1,6 @@
+{
+  "name": "CivicFlow",
+  "description": "AI-Powered Civic Issue Reporting & Resolution Platform",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
